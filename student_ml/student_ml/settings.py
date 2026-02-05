@@ -77,9 +77,9 @@ WSGI_APPLICATION = "student_ml.wsgi.application"
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.postgresql",
-        "NAME": "models",
+        "NAME": "ml",
         "USER": "postgres",
-        "PASSWORD": "forgiveness",
+        "PASSWORD": "1234",
         "HOST": "localhost",  # or your DB host
         "PORT": "5432",
     }

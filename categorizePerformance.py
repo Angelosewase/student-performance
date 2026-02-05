@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Create DataFrame
-df = pd.read_csv('StudentPerformance.csv')
+df = pd.read_csv('student_ml/StudentPerformance.csv')
 
 # Categorization function
 def categorize_student(study_hours, sleep_hours):
